@@ -1,0 +1,70 @@
+name: Actualizar experiencias BEPP
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '47 13 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/bepp-sync.yml'
+permissions:
+  contents: write
+concurrency:
+  group: bepp-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Recolectar y guardar sin sobrescribir cambios remotos
+        shell: bash
+        run: |
+          git config user.name 'bepp-sync[bot]'
+          git config user.email 'bepp-sync[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            if [ -f scripts/sync.py ] && [ -f public/index.html ]; then
+              BEPP_DIR=.
+            elif [ -f bepp-chaco-v1/scripts/sync.py ] && [ -f bepp-chaco-v1/public/index.html ]; then
+              BEPP_DIR=bepp-chaco-v1
+            else
+              echo 'No se encuentra la estructura del BEPP.'; exit 1
+            fi
+            echo "BEPP_DIR=$BEPP_DIR" >> "$GITHUB_ENV"
+            python "$BEPP_DIR/scripts/test_sync.py"
+            python "$BEPP_DIR/scripts/sync.py"
+            git add "$BEPP_DIR/public/data/candidates.json" "$BEPP_DIR/public/data/status.json"
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m 'Actualizar catálogo BEPP'
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 5
+          done
+          echo 'No se pudieron guardar las actualizaciones sin conflicto.'
+          exit 1
+      - name: Publicar si existe hook
+        env:
+          DEPLOY_HOOK: ${{ secrets.CF_DEPLOY_HOOK }}
+        run: |
+          if [ -n "$DEPLOY_HOOK" ]; then
+            curl --fail --silent --show-error -X POST "$DEPLOY_HOOK" >/dev/null
+          fi
+      - name: Verificar salud
+        run: |
+          python - <<'PY'
+          import os,json
+          from pathlib import Path
+          s=json.loads((Path(os.environ['BEPP_DIR'])/'public/data/status.json').read_text())
+          print(s['summary'])
+          for x in s['sources']:
+              if x['status']=='error':print('::warning::'+x['source']+': '+x['error'].replace('\n',' '))
+          if s['health']=='error':raise SystemExit('Ninguna fuente respondió; se conserva el catálogo anterior.')
+          PY
