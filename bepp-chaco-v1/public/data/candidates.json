@@ -1,4 +1,773 @@
 {
   "schema_version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "1cac15befddc9ebff0f5150c",
+      "source": "J-PAL",
+      "title": "Information Provision via Mobile Phones to Increase Mobile Banking in Ghana",
+      "url": "https://www.povertyactionlab.org/evaluation/information-provision-mobile-phones-increase-mobile-banking-ghana",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "ff6c1c2cfdbba204407478b3",
+      "source": "J-PAL",
+      "title": "Changing Handwashing Behavior with Edutainment in Bangladesh",
+      "url": "https://www.povertyactionlab.org/evaluation/changing-handwashing-behavior-edutainment-bangladesh",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "b1dfd58f26c24e6c3d17b4fa",
+      "source": "J-PAL",
+      "title": "The Impact of Exposure to Discordant Media on Political Polarization in Turkey",
+      "url": "https://www.povertyactionlab.org/evaluation/impact-exposure-discordant-media-political-polarization-turkey",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "e763e55af9767b8b55c47cd8",
+      "source": "J-PAL",
+      "title": "Providing information on wood heating to decrease indoor air pollution in France",
+      "url": "https://www.povertyactionlab.org/evaluation/providing-information-wood-heating-decrease-indoor-air-pollution-france",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "3b56022ef5b858b134758fd8",
+      "source": "J-PAL",
+      "title": "Informing Policy with Research in Brazil",
+      "url": "https://www.povertyactionlab.org/evaluation/informing-policy-research-brazil",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "1b9968ab353eb164cb3dd35a",
+      "source": "J-PAL",
+      "title": "Empowering Female Migrant Workers to Access Quality Overseas Placement Services in Indonesia",
+      "url": "https://www.povertyactionlab.org/evaluation/empowering-female-migrant-workers-access-quality-overseas-placement-services-indonesia",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "0139f15be956d06ecbc8d3a6",
+      "source": "J-PAL",
+      "title": "The Impact of Malaria Testing and Treatment on Sugarcane Cutter Earnings in Nigeria",
+      "url": "https://www.povertyactionlab.org/evaluation/impact-malaria-testing-and-treatment-sugarcane-cutter-earnings-nigeria",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "7d68f8109e292cc8a77fa598",
+      "source": "J-PAL",
+      "title": "Developing Students’ Holistic Skills Through Theater-Based Learning in India",
+      "url": "https://www.povertyactionlab.org/evaluation/developing-students-holistic-skills-through-theater-based-learning-india",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "429d1d9d0474a425d887b430",
+      "source": "J-PAL",
+      "title": "The Impact of Cash Incentives and Health Messaging on Covid-19 Vaccination Rates in Ghana",
+      "url": "https://www.povertyactionlab.org/evaluation/impact-cash-incentives-and-health-messaging-covid-19-vaccination-rates-ghana",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "28ca062871651014856d59d6",
+      "source": "J-PAL",
+      "title": "E-mail Reminders for Prescription Monitoring Program Usage Among Clinicians in the United States",
+      "url": "https://www.povertyactionlab.org/evaluation/e-mail-reminders-prescription-monitoring-program-usage-among-clinicians-united-states",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "77c8fd6e8522b07e5f506f07",
+      "source": "J-PAL",
+      "title": "Separating Diagnosis and Treatment: Using Incentives to Improve Malaria Care in Kenya",
+      "url": "https://www.povertyactionlab.org/evaluation/separating-diagnosis-and-treatment-using-incentives-improve-malaria-care-kenya",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "05fa609c5c7a7e590971a79b",
+      "source": "J-PAL",
+      "title": "Exercise Incentives to Encourage Adults to Walk More in India",
+      "url": "https://www.povertyactionlab.org/evaluation/exercise-incentives-encourage-adults-walk-more-india",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "5db6786109cf8e0dafd8c71e",
+      "source": "J-PAL",
+      "title": "Giving Cash to Help Women Make Their Own Reproductive Choices in Zambia",
+      "url": "https://www.povertyactionlab.org/evaluation/giving-cash-help-women-make-their-own-reproductive-choices-zambia",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "096229ee6d0debf1561ef61f",
+      "source": "J-PAL",
+      "title": "Access to Doctors and Health Outcomes in Nigeria",
+      "url": "https://www.povertyactionlab.org/evaluation/access-doctors-and-health-outcomes-nigeria",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "c8c4889ac3433246390beca8",
+      "source": "J-PAL",
+      "title": "Housing Quality Improvements for Garment Workers in India",
+      "url": "https://www.povertyactionlab.org/evaluation/housing-quality-improvements-garment-workers-india",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "1decebf9c6f9a837218617f9",
+      "source": "J-PAL",
+      "title": "The Impact of Pre‐Arraignment Legal Representation on Pretrial Release and Criminal Case Outcomes in Santa Clara County, California",
+      "url": "https://www.povertyactionlab.org/evaluation/impact-pre-arraignment-legal-representation-pretrial-release-and-criminal-case-outcomes",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "340c9b235c5d77663a42d6aa",
+      "source": "BID",
+      "title": "The Impact of Policy Measures on Trade in Services in Latin America and the Caribbean",
+      "url": "https://doi.org/10.18235/0003355",
+      "date": "2021",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "f634eb7739524a822dd165c7",
+      "source": "BID",
+      "title": "Policy Evaluation Framework on the Governance of Critical Infrastructure Resilience in Latin America",
+      "url": "https://doi.org/10.18235/0000819",
+      "date": "2017",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "48780eb6937a8add887b3830",
+      "source": "BID",
+      "title": "Entry and Exit of Banks in Latin America and the Caribbean: Public Policy Concerns and a Proposed Solution",
+      "url": "https://doi.org/10.18235/0011546",
+      "date": "1997",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "071dc286bd1f30650cca6ad2",
+      "source": "BID",
+      "title": "Interplay Between Innovation Barriers and Cooperation in Latin America: Lessons for Public Policy",
+      "url": "https://doi.org/10.18235/0005674",
+      "date": "2024",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "35cbbf9c321391ea73c112de",
+      "source": "BID",
+      "title": "The Impact of United States Competitiveness Policy Reform on Latin America: An Analysis of the CHIPS and Science Act of 2022",
+      "url": "https://doi.org/10.18235/0013349",
+      "date": "2024",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "5de08324c060509c04ad27af",
+      "source": "BID",
+      "title": "Using Big Data and its Analytical Techniques for Public Policy Design and Implementation in Latin America and the Caribbean",
+      "url": "https://doi.org/10.18235/0000694",
+      "date": "2017",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "1d67b4d02e6634724fc5f51c",
+      "source": "BID",
+      "title": "Evaluating the impact of Public-Private Partnerships Enabling Conditions on Infrastructure Development: Evidence from Latin America and the Caribbean",
+      "url": "https://doi.org/10.18235/0013616",
+      "date": "2025",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "9d216d2240ee2fa6b9e64c6b",
+      "source": "BID",
+      "title": "Infrascope 2023/24: Measuring the Enabling Environment for Public-Private Partnerships in Infrastructure in Latin America and the Caribbean",
+      "url": "https://doi.org/10.18235/0013534",
+      "date": "2025",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "3d94ed701a03152acdd83f0e",
+      "source": "BID",
+      "title": "Monitoring and Assessing the Impact of Supply Chain 4.0 in Latin America: Framework, Application to Agribusiness and Policy Discussions",
+      "url": "https://doi.org/10.18235/0001765",
+      "date": "2019",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "54230521396a847ce0b03c26",
+      "source": "BID",
+      "title": "Public Expenditures, Impact Evaluations and Agricultural Productivity: Summary of the Evidence from Latin America and the Caribbean",
+      "url": "https://doi.org/10.18235/0000627",
+      "date": "2017",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "e706f9543e430656180ebe4b",
+      "source": "BID",
+      "title": "Primeira Infância Melhor: Transforming the Attention towards the First Years of Life in Latin America: Challenges and Achievements of a Public Policy in Southern Brazil",
+      "url": "https://doi.org/10.18235/0000814",
+      "date": "2017",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "f9bbe0c594d7f6b3b0dff947",
+      "source": "BID",
+      "title": "Cities and Public Health in Latin America",
+      "url": "https://doi.org/10.18235/0003692",
+      "date": "2021",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "72a0e515b02a4054cd478d87",
+      "source": "BID",
+      "title": "Latin America and the Caribbean Standardized Public Debt Database: Data as of December 2023",
+      "url": "https://doi.org/10.18235/0013346",
+      "date": "2024",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "93d313d91438da38dfb65957",
+      "source": "BID",
+      "title": "Latin America and the Caribbean Standardized Public Debt Database: Data as of June 2023",
+      "url": "https://doi.org/10.18235/0005538",
+      "date": "2024",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "7ac75fe1b824dfdea4576b0b",
+      "source": "BID",
+      "title": "Private Schooling in Latin America: Trends and Public Policies",
+      "url": "https://doi.org/10.18235/0001394",
+      "date": "2018",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "3e60d74e8b94545948c81a52",
+      "source": "BID",
+      "title": "Towards the Valorization of Solid Waste in Latin America and the Caribbean: Basic Concepts, Feasibility Analysis and Public Policy Recommendations",
+      "url": "https://doi.org/10.18235/0003971",
+      "date": "2022",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "6dbd7ab428463ea00802f0cc",
+      "source": "BID",
+      "title": "Latin America and the Caribbean Standardized Public Debt Database: Data as of December 2021",
+      "url": "https://doi.org/10.18235/0004475",
+      "date": "2022",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "9b173990b481bff5e1af146c",
+      "source": "BID",
+      "title": "Genome Editing in Latin America: CRISPR Patent and Licensing Policy",
+      "url": "https://doi.org/10.18235/0003409",
+      "date": "2021",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "54af786a14d6b0e0e8f855f2",
+      "source": "BID",
+      "title": "Macro Policy and Employment Problems in Latin America",
+      "url": "https://doi.org/10.18235/0011550",
+      "date": "1998",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "25fc0ec0e35d2dc8746795b6",
+      "source": "BID",
+      "title": "Latin America and the Caribbean Standardized Public Debt Database: Data as of December 2022",
+      "url": "https://doi.org/10.18235/0004982",
+      "date": "2023",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "c69c31ad9d8eb7a4af3f69a4",
+      "source": "BID",
+      "title": "Latin America and the Caribbean Standardized Public Debt Database: Data as of June 2022",
+      "url": "https://doi.org/10.18235/0004718",
+      "date": "2023",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "f359ec41c38e6fcc9c5050f3",
+      "source": "BID",
+      "title": "Latin America and the Caribbean Standardized Public Debt Database: Data as of December 2020",
+      "url": "https://doi.org/10.18235/0003600",
+      "date": "2021",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "d6d3e32c9e502438db9b06c9",
+      "source": "BID",
+      "title": "Public Policy to Tackle Covid-19: Recommendations for Latin America and the Caribbean",
+      "url": "https://doi.org/10.18235/0002302",
+      "date": "2020",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "c646096d554281272258ba07",
+      "source": "BID",
+      "title": "Latin America and the Caribbean Standardized Public Debt Database: Data as of December 2019",
+      "url": "https://doi.org/10.18235/0002864",
+      "date": "2020",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "6f21c2d7b1887e56cd653cd6",
+      "source": "BID",
+      "title": "Latin American Youth in Transition: A Policy Paper on Youth Unemployment in Latin America and the Caribbean",
+      "url": "https://doi.org/10.18235/0008409",
+      "date": "2002",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "3d1275a0887f56b041bab48a",
+      "source": "BID",
+      "title": "A Digital Trade Policy for Latin America and the Caribbean",
+      "url": "https://doi.org/10.18235/0001265",
+      "date": "2018",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "2a1c062e23b3855a21191316",
+      "source": "BID",
+      "title": "Financial Intermediation and Policy-Based Lending: Policy Recommendations for Latin America and the Caribbean",
+      "url": "https://doi.org/10.18235/0011607",
+      "date": "1997",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "7074fa43a51732d338ffd201",
+      "source": "BID",
+      "title": "Senior Public Management Systems in Latin America: Analysis, Perspectives and Conclusions",
+      "url": "https://doi.org/10.18235/0010535",
+      "date": "2002",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "dea8619943d954c70c5263f4",
+      "source": "BID",
+      "title": "Public Investment in Infrastructure in Latin America: Is Debt the Culprit?",
+      "url": "https://doi.org/10.18235/0010876",
+      "date": "2007",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "d33d610ee3d0d88247d15e62",
+      "source": "BID",
+      "title": "Public Sector Efficiency: Evidence for Latin America",
+      "url": "https://doi.org/10.18235/0006949",
+      "date": "2013",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "2e2ea9bcb7f38680184749a5",
+      "source": "BID",
+      "title": "Fiscal Rules and the Behavior of Public Investment in Latin America and the Caribbean: Towards Growth-Friendly Fiscal Policy?: The case of Argentina",
+      "url": "https://doi.org/10.18235/0003057",
+      "date": "2021",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "3a46b11d2c436a0b5217b900",
+      "source": "BID",
+      "title": "Leadership and Capacity Building for Public Sector Executives: Proceedings from the 2nd Policy and Knowledge Summit between China and Latin America and the Caribbean",
+      "url": "https://doi.org/10.18235/0007965",
+      "date": "2016",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "7cb61671aa829d9fb42f37e7",
+      "source": "BID",
+      "title": "National Health Accounts in Latin America and Caribbean: Concept, Results and Policy Uses",
+      "url": "https://doi.org/10.18235/0012213",
+      "date": "2001",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "ec463dc4c96e84626d2d958f",
+      "source": "BID",
+      "title": "Lessons for Latin America from Comparative Education: South Korea’s Teacher Policy",
+      "url": "https://doi.org/10.18235/0002322",
+      "date": "2020",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "049bd560a4d23385074855db",
+      "source": "BID",
+      "title": "Impact Investment for Biodiversity Conservation: Cases from Latin America and the Caribbean",
+      "url": "https://doi.org/10.18235/0003025",
+      "date": "2021",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "4668e7ce14002a595241e6bb",
+      "source": "BID",
+      "title": "Macroprudential Policy and Labor Market Dynamics in Latin America",
+      "url": "https://doi.org/10.18235/0011688",
+      "date": "2015",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "dec263f8457a53e448715611",
+      "source": "BID",
+      "title": "Informal Employment in Latin America and the Caribbean: Causes, Consequences and Policy Recommendations",
+      "url": "https://doi.org/10.18235/0008407",
+      "date": "2002",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "55ce6d32cac4e1b78c696bd1",
+      "source": "BID",
+      "title": "Financial Inclusion in Latin America: Facts, Obstacles and Central Banks' Policy Issues",
+      "url": "https://doi.org/10.18235/0007016",
+      "date": "2016",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "5b49faa3dc3d9eed325d40cd",
+      "source": "BID",
+      "title": "Political Institutions, Policymaking, and Economic Policy in Latin America",
+      "url": "https://doi.org/10.18235/0010931",
+      "date": "2010",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "6939a71276f69147df3f0c83",
+      "source": "BID",
+      "title": "Facilitating Trade in Latin America and the Caribbean: An Implementation Policy Agenda",
+      "url": "https://doi.org/10.18235/0010708",
+      "date": "2015",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "67dca03108b46d62b0ac1b54",
+      "source": "BID",
+      "title": "Saving Behavior in Latin America: Overview and Policy Issues",
+      "url": "https://doi.org/10.18235/0011595",
+      "date": "1997",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "d79d5c59c7cda0f58ec7185d",
+      "source": "BID",
+      "title": "Public Opinion on Migration in Latin America and the Caribbean",
+      "url": "https://doi.org/10.18235/0004699",
+      "date": "2023",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "4335ce31d8801c4465aa4980",
+      "source": "BID",
+      "title": "Digitalizing Public Services: Opportunities for Latin America and the Caribbean",
+      "url": "https://doi.org/10.18235/0004543",
+      "date": "2022",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "5dbf8f6a4e897a8cebaf8a60",
+      "source": "BID",
+      "title": "Policy Instruments and Financing Mechanisms for the Sustainable Use of Forests in Latin America",
+      "url": "https://doi.org/10.18235/0011605",
+      "date": "1996",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "1a585985eda9b752afb84495",
+      "source": "BID",
+      "title": "Minimum Wage Policy and Inequality in Latin America and the Caribbean",
+      "url": "https://doi.org/10.18235/0004975",
+      "date": "2023",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "d96822cc81ab9ca33c3dcd3e",
+      "source": "BID",
+      "title": "Industrial Policy in Latin America and the Caribbean at the Turn of the Century",
+      "url": "https://doi.org/10.18235/0011561",
+      "date": "2001",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "d7efbea8bfe1b7df81e0b30e",
+      "source": "BID",
+      "title": "Does Owning Your Home Make You Happier?: Impact Evidence from Latin America",
+      "url": "https://doi.org/10.18235/0011137",
+      "date": "2010",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "1e5f51397f039beb73d8379d",
+      "source": "BID",
+      "title": "The Euro Experience: A Review of the Euro Crisis, Policy Issues, Issues Going Forward and Policy Implications for Latin America",
+      "url": "https://doi.org/10.18235/0008419",
+      "date": "2012",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "4ab2caf039ba600078fae845",
+      "source": "BID",
+      "title": "Towards Good Governance of Public-Private Alliance Councils Supporting Industrial Policies in Latin America",
+      "url": "https://doi.org/10.18235/0010576",
+      "date": "2014",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "d4dcb68f95e0777b7a6b1c0b",
+      "source": "BID",
+      "title": "Grading Fiscal Policy in Latin America in the Last Decade",
+      "url": "https://doi.org/10.18235/0008441",
+      "date": "2014",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "0983ab94d135175d3720eeea",
+      "source": "BID",
+      "title": "Fiscal Policy, Income Redistribution, and Poverty Reduction in Latin America",
+      "url": "https://doi.org/10.18235/0005237",
+      "date": "2023",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "e6fa78e0e3e9d2b24fa261a4",
+      "source": "BID",
+      "title": "Who Decides Social Policy?: Social Networks and the Political Economy of Social Policy in Latin America and the Caribbean",
+      "url": "https://doi.org/10.18235/0002802",
+      "date": "2020",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "a95d2070b74581557fbf611a",
+      "source": "BID",
+      "title": "Evidence-Based Policy Approaches for Preventing Intrafamily Violence and Reducing Criminal Behavior in Latin America",
+      "url": "https://doi.org/10.18235/0006372",
+      "date": "2017",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "f796bb79ba3edbc0b2438db2",
+      "source": "BID",
+      "title": "Evidence-Based Gender Equality Policy and Pay in Latin America and the Caribbean: Progress and Challenges",
+      "url": "https://doi.org/10.18235/0001614",
+      "date": "2018",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "7d6441a9bc2aa4adeeaa6f25",
+      "source": "BID",
+      "title": "Myth, Reality, and Reform: Higher Education Policy in Latin America",
+      "url": "https://doi.org/10.18235/0012328",
+      "date": "2000",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "cfbcf54565475137bf9d5a5c",
+      "source": "BID",
+      "title": "The Youth Entrepreneurship Programme in Latin America and the Caribbean: Impact Report",
+      "url": "https://doi.org/10.18235/0002821",
+      "date": "2020",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "ddf617ad1cbddc974eaadd11",
+      "source": "BID",
+      "title": "Towards Effective Social Insurance in Latin America: The Importance of Countercyclical Fiscal Policy",
+      "url": "https://doi.org/10.18235/0010813",
+      "date": "2003",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "4de6e1d6aaa28b02a884d56b",
+      "source": "BID",
+      "title": "The Macroeconomics of Capital Flows to Latin America: Experience and Policy Issues",
+      "url": "https://doi.org/10.18235/0011580",
+      "date": "1995",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "099bcf46616c2925999f4d68",
+      "source": "BID",
+      "title": "Occupational Safety and Health in Latin America and the Caribbean: Overview, Issues and Policy Recommendations.",
+      "url": "https://doi.org/10.18235/0008406",
+      "date": "2002",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "6455822e6594d9876f0a8084",
+      "source": "BID",
+      "title": "Towards an Evaluation of Regional Integration in Latin America in the 1990s",
+      "url": "https://doi.org/10.18235/0011085",
+      "date": "1998",
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "1e9ed1da206bc2f8ef7e5415",
+      "source": "CIPPEC",
+      "title": "Evaluación ex post del Programa de obras múltiples en municipios en Argentina",
+      "url": "https://www.cippec.org/publicacion/evaluacion-ex-post-del-programa-de-obras-multiples-en-municipios-en-argentina/",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "ee3c39bd338905aee4e806c4",
+      "source": "CIPPEC",
+      "title": "Evaluación ex post del Programa de desarrollo de recursos físicos educativos en Argentina",
+      "url": "https://www.cippec.org/publicacion/evaluacion-ex-post-del-programa-de-desarrollo-de-recursos-fisicos-educativos-en-argentina/",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "f953769e69efbeee87949870",
+      "source": "CIPPEC",
+      "title": "Evaluación del Programa de desarrollo turístico PRODETUR en Fortaleza, Brasil",
+      "url": "https://www.cippec.org/publicacion/evaluacion-del-programa-de-desarrollo-turistico-prodetur-en-fortaleza-brasil/",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "fa9ce0509024671e52a62086",
+      "source": "CIPPEC",
+      "title": "Evaluación del Programa de Fortalecimiento del sector energético en Uruguay",
+      "url": "https://www.cippec.org/publicacion/evaluacion-del-programa-de-fortalecimiento-del-sector-energetico-en-uruguay/",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "c111618e0a48b740e5eed26d",
+      "source": "CIPPEC",
+      "title": "Efectos emergentes del fortalecimiento de las plataformas digitales. Informe de evaluación del Premio Emprendedor Digital.",
+      "url": "https://www.cippec.org/publicacion/efectos-emergentes-del-fortalecimiento-de-las-plataformas-digitales/",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "6b6cb0fbf35b176fe69363cb",
+      "source": "CIPPEC",
+      "title": "Estrategia de contención del COVID-19 en el Barrio Padre Carlos Mugica: Evaluación de impacto",
+      "url": "https://www.cippec.org/publicacion/covid-barrio-mugica-evaluacion-impacto/",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "0aa0a78688ffc2aaa737bc5e",
+      "source": "CIPPEC",
+      "title": "Estrategia de contención del COVID-19 en el Barrio Padre Carlos Mugica: Evaluación de proceso",
+      "url": "https://www.cippec.org/publicacion/covid-barrio-mugica-evaluacion-proceso/",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "38c5c358951f449ad257e864",
+      "source": "CIPPEC",
+      "title": "Evaluación de proyectos de infraestructura vial",
+      "url": "https://www.cippec.org/publicacion/evaluacion-de-proyectos-de-infraestructura-vial/",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "2c2c4beded4a4cc57592968d",
+      "source": "CIPPEC",
+      "title": "Monitoreo y Evaluación del Plan del Norte de la Provincia de Santa Fe",
+      "url": "https://www.cippec.org/publicacion/monitoreo-y-evaluacion-del-plan-del-norte-de-la-provincia-de-santa-fe/",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "a029ee0a53bdf94f5ed6226d",
+      "source": "CIPPEC",
+      "title": "Evaluación final del Plan del Norte 2016-2019. Arraigo regional",
+      "url": "https://www.cippec.org/publicacion/evaluacion-final-del-plan-del-norte-2016-2019-arraigo-regional/",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "615717211fa8c07479cc43c8",
+      "source": "CIPPEC",
+      "title": "Evaluación final del Plan del Norte 2016-2019. Economía para el desarrollo",
+      "url": "https://www.cippec.org/publicacion/evaluacion-final-del-plan-del-norte-2016-2019-economia-para-el-desarrollo/",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "ef9c4516188764fc0ef21d2c",
+      "source": "CIPPEC",
+      "title": "Evaluación final del Plan del Norte 2016-2019. Integración territorial",
+      "url": "https://www.cippec.org/publicacion/evaluacion-final-del-plan-del-norte-2016-2019-integracion-territorial/",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "3bf51e09c6ac8c192c43f44f",
+      "source": "CIPPEC",
+      "title": "Análisis de los Centros de Primera Infancia. Principales resultados",
+      "url": "https://www.cippec.org/publicacion/analisis-de-los-centros-de-primera-infancia-principales-resultados/",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "db7cf1ea24925e9b7fda801c",
+      "source": "CIPPEC",
+      "title": "Evaluación de los efectos de la Boleta Única Electrónica: evidencia experimental de las elecciones en Chaco 2015",
+      "url": "https://www.cippec.org/publicacion/evaluacion-de-los-efectos-de-la-boleta-unica-electronica-evidencia-experimental-de-las-elecciones-en-chaco-2015/",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "e65269b332b20466adff46cb",
+      "source": "CIPPEC",
+      "title": "Evaluación de los Centros de Actividades Juveniles (CAJ) del Ministerio de Educación y Deportes de la Nación",
+      "url": "https://www.cippec.org/publicacion/evaluacion-de-los-centros-de-actividades-juveniles-caj/",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "e625084d1ff4301b499747bd",
+      "source": "CIPPEC",
+      "title": "Lecciones aprendidas y desafíos sobre la incidencia en políticas públicas de las evaluaciones de impacto en América Latina",
+      "url": "https://www.cippec.org/publicacion/lecciones-aprendidas-y-desafios-sobre-la-incidencia-en-politicas-publicas-de-las-evaluaciones-de-impacto-en-america-latina/",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "77be6a3bc2efd0a72bab1cfe",
+      "source": "CIPPEC",
+      "title": "Evaluación de la incidencia del Consejo Económico y Social de la Ciudad Autónoma de Buenos Aires",
+      "url": "https://www.cippec.org/publicacion/evaluacion-de-la-incidencia-del-consejo-economico-y-social-de-la-ciudad-autonoma-de-buenos-aires/",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "f86b908caae2626895587a61",
+      "source": "CIPPEC",
+      "title": "Evaluación del rol de la Procuración Penitenciaria de la Nación en la protección de derechos de las personas privadas de su libertad",
+      "url": "https://www.cippec.org/publicacion/evaluacion-del-rol-de-la-procuracion-penitenciaria-de-la-nacion-en-la-proteccion-de-derechos-de-las-personas-privadas-de-su-libertad/",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "4d111a426966d5d90d0f7e21",
+      "source": "CIPPEC",
+      "title": "Evaluación del Programa \"1000 Días\" en el Municipio de San Miguel, Provincia de Buenos Aires",
+      "url": "https://www.cippec.org/publicacion/evaluacion-del-impacto-del-programa-1000-dias-en-el-municipio-de-san-miguel-provincia-de-buenos-aires/",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "6e1ebdf6a70bae58540db067",
+      "source": "CIPPEC",
+      "title": "Evaluación del servicio de abastecimiento de agua potable del acueducto del norte santafesino",
+      "url": "https://www.cippec.org/publicacion/evaluacion-del-servicio-de-abastecimiento-de-agua-potable-del-acueducto-del-norte-santafesino/",
+      "date": null,
+      "evidence_status": "candidate"
+    }
+  ]
 }

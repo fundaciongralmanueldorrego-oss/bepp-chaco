@@ -1,7 +1,35 @@
 {
   "schema_version": 1,
-  "checked_at": null,
-  "health": "initial",
-  "sources": [],
-  "summary": "Catálogo inicial documentado. Recolección remota pendiente."
+  "checked_at": "2026-11-29T14:29:13+00:00",
+  "health": "partial",
+  "sources": [
+    {
+      "source": "J-PAL",
+      "status": "ok",
+      "detected": 16,
+      "new": 16
+    },
+    {
+      "source": "Banco Mundial",
+      "status": "error",
+      "detected": 0,
+      "new": 0,
+      "error": "No se reconocieron fichas documentales"
+    },
+    {
+      "source": "BID",
+      "status": "ok",
+      "detected": 60,
+      "new": 60
+    },
+    {
+      "source": "CIPPEC",
+      "status": "ok",
+      "detected": 20,
+      "new": 20
+    }
+  ],
+  "documented_count": 12,
+  "candidate_count": 96,
+  "summary": "3/4 recolectores respondieron; 1 errores; 96 nuevas referencias; 12 experiencias documentadas. Validación de referencias pendiente."
 }
