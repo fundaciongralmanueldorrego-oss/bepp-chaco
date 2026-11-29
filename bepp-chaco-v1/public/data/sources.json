@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "name": "J-PAL",
+      "url": "https://www.povertyactionlab.org/es/evaluaciones",
+      "method": "Índice público de evaluaciones; referencias para revisar."
+    },
+    {
+      "name": "Banco Mundial",
+      "url": "https://documents.worldbank.org/en/publication/documents-reports/api",
+      "method": "API documental: Argentina y América Latina."
+    },
+    {
+      "name": "BID",
+      "url": "https://publications.iadb.org/",
+      "method": "Metadatos Crossref del prefijo 10.18235, búsqueda temática."
+    },
+    {
+      "name": "CIPPEC",
+      "url": "https://www.cippec.org/proyecto/imppacto-evaluaciones-independientes/",
+      "method": "Índice público de evaluaciones independientes."
+    },
+    {
+      "name": "SIEMPRO",
+      "url": "https://www.argentina.gob.ar/politicassociales/siempro/monitoreo-y-evaluacion/evaluaciones-realizadas-y-en-curso",
+      "method": "Consulta manual pendiente de acceso estructurado verificable."
+    },
+    {
+      "name": "CEPAL",
+      "url": "https://repositorio.cepal.org/",
+      "method": "Consulta manual; cosecha de metadatos sujeta a coordinación con la biblioteca según sus condiciones de uso."
+    }
+  ]
+}
