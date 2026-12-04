@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-03T16:11:37+00:00",
+  "checked_at": "2026-12-04T14:51:32+00:00",
   "health": "partial",
   "sources": [
     {
@@ -30,6 +30,6 @@
     }
   ],
   "documented_count": 12,
-  "candidate_count": 98,
+  "candidate_count": 99,
   "summary": "3/4 recolectores respondieron; 1 errores; 1 nuevas referencias; 12 experiencias documentadas. Validación de referencias pendiente."
 }
