@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-12T14:51:53+00:00",
+  "checked_at": "2026-12-13T14:53:04+00:00",
   "health": "partial",
   "sources": [
     {
@@ -24,12 +24,13 @@
     },
     {
       "source": "CIPPEC",
-      "status": "ok",
-      "detected": 20,
-      "new": 20
+      "status": "error",
+      "detected": 0,
+      "new": 0,
+      "error": "HTTP Error 500: Internal Server Error"
     }
   ],
   "documented_count": 12,
   "candidate_count": 120,
-  "summary": "3/4 recolectores respondieron; 1 errores; 20 nuevas referencias; 12 experiencias documentadas. Validación de referencias pendiente."
+  "summary": "2/4 recolectores respondieron; 2 errores; 0 nuevas referencias; 12 experiencias documentadas. Validación de referencias pendiente."
 }
