@@ -1008,6 +1008,46 @@
       "url": "https://www.povertyactionlab.org/evaluation/improving-climate-resistance-through-bundled-contract-farming",
       "date": null,
       "evidence_status": "candidate"
+    },
+    {
+      "id": "5180b87aeb53bbebb822f374",
+      "source": "J-PAL",
+      "title": "Scaling Personalized Adaptive Learning (PAL) for Math and Language in India",
+      "url": "https://www.povertyactionlab.org/evaluation/scaling-personalized-adaptive-learning-pal-math-and-language-india",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "2188ab9a221a04002f2b4a96",
+      "source": "J-PAL",
+      "title": "Structured Teaching and Targeted Remediation to Improve Reading Skills in Ghana",
+      "url": "https://www.povertyactionlab.org/evaluation/structured-teaching-and-targeted-remediation-improve-reading-skills-ghana",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "7364dde2c0ad60ca3a9227a8",
+      "source": "J-PAL",
+      "title": "Delegating Property Tax Collection to Local Elites in the DRC",
+      "url": "https://www.povertyactionlab.org/evaluation/delegating-property-tax-collection-local-elites-drc",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "09c3890788f01cfb660cb7dd",
+      "source": "J-PAL",
+      "title": "A Safer Monitoring Tool to Help Workers Report Harassment in Bangladesh",
+      "url": "https://www.povertyactionlab.org/evaluation/safer-monitoring-tool-help-workers-report-harassment-bangladesh",
+      "date": null,
+      "evidence_status": "candidate"
+    },
+    {
+      "id": "55ca5d896dc2420ee7a4832f",
+      "source": "J-PAL",
+      "title": "Human-AI Cooperation to Improve Tutoring in the United States",
+      "url": "https://www.povertyactionlab.org/evaluation/human-ai-cooperation-improve-tutoring-united-states",
+      "date": null,
+      "evidence_status": "candidate"
     }
   ]
 }
