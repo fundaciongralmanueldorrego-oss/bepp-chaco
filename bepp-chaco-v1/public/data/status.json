@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-23T19:43:40+00:00",
+  "checked_at": "2026-12-24T19:41:38+00:00",
   "health": "partial",
   "sources": [
     {
       "source": "J-PAL",
       "status": "ok",
       "detected": 16,
-      "new": 2
+      "new": 0
     },
     {
       "source": "Banco Mundial",
@@ -31,5 +31,5 @@
   ],
   "documented_count": 12,
   "candidate_count": 135,
-  "summary": "3/4 recolectores respondieron; 1 errores; 2 nuevas referencias; 12 experiencias documentadas. Validación de referencias pendiente."
+  "summary": "3/4 recolectores respondieron; 1 errores; 0 nuevas referencias; 12 experiencias documentadas. Validación de referencias pendiente."
 }
