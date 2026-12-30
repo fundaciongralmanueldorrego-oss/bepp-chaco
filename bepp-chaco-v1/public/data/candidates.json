@@ -1080,6 +1080,14 @@
       "url": "https://www.povertyactionlab.org/evaluation/expanding-access-finance-through-micro-equity-egypt",
       "date": null,
       "evidence_status": "candidate"
+    },
+    {
+      "id": "5bb5ce91062d67ba856c49c0",
+      "source": "BID",
+      "title": "Automatic Stabilization and Fiscal Policy: Some Quantitative Implications for Latin America and the Caribbean",
+      "url": "https://doi.org/10.18235/0011425",
+      "date": "2012",
+      "evidence_status": "candidate"
     }
   ]
 }
