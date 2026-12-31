@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-30T20:27:23+00:00",
+  "checked_at": "2026-12-31T20:42:38+00:00",
   "health": "partial",
   "sources": [
     {
@@ -20,7 +20,7 @@
       "source": "BID",
       "status": "ok",
       "detected": 60,
-      "new": 1
+      "new": 0
     },
     {
       "source": "CIPPEC",
@@ -31,5 +31,5 @@
   ],
   "documented_count": 12,
   "candidate_count": 136,
-  "summary": "3/4 recolectores respondieron; 1 errores; 1 nuevas referencias; 12 experiencias documentadas. Validación de referencias pendiente."
+  "summary": "3/4 recolectores respondieron; 1 errores; 0 nuevas referencias; 12 experiencias documentadas. Validación de referencias pendiente."
 }
